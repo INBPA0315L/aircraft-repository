@@ -1,0 +1,217 @@
+[
+  {
+    "type": "A320",
+    "code": "A320-200",
+    "manufacturer": "Airbus",
+    "release": 1988,
+    "configurations": [
+      {
+        "code": "CFG1",
+        "airline": "Delta Airlines",
+        "popularity": 85
+      },
+      {
+        "code": "CFG2",
+        "airline": "American Airlines",
+        "popularity": 90
+      }
+    ]
+  },
+  {
+    "type": "737",
+    "code": "737-800",
+    "manufacturer": "Boeing",
+    "release": 1998,
+    "configurations": [
+      {
+        "code": "CFG3",
+        "airline": "United Airlines",
+        "popularity": 88
+      },
+      {
+        "code": "CFG4",
+        "airline": "Southwest Airlines",
+        "popularity": 92
+      },
+      {
+        "code": "CFG5",
+        "airline": "Ryanair",
+        "popularity": 75
+      }
+    ]
+  },
+  {
+    "type": "E190",
+    "code": "E190-AR",
+    "manufacturer": "Embraer",
+    "release": 2004,
+    "configurations": [
+      {
+        "code": "CFG6",
+        "airline": "JetBlue",
+        "popularity": 80
+      },
+      {
+        "code": "CFG7",
+        "airline": "Azul",
+        "popularity": 85
+      }
+    ]
+  },
+  {
+    "type": "F100",
+    "code": "F100",
+    "manufacturer": "Fokker",
+    "release": 1986,
+    "configurations": [
+      {
+        "code": "CFG8",
+        "airline": "QantasLink",
+        "popularity": 70
+      },
+      {
+        "code": "CFG9",
+        "airline": "Alliance Airlines",
+        "popularity": 65
+      },
+      {
+        "code": "CFG10",
+        "airline": "KLM Cityhopper",
+        "popularity": 78
+      }
+    ]
+  },
+  {
+    "type": "A380",
+    "code": "A380-800",
+    "manufacturer": "Airbus",
+    "release": 2005,
+    "configurations": [
+      {
+        "code": "CFG11",
+        "airline": "Emirates",
+        "popularity": 95
+      },
+      {
+        "code": "CFG12",
+        "airline": "Singapore Airlines",
+        "popularity": 93
+      },
+      {
+        "code": "CFG13",
+        "airline": "British Airways",
+        "popularity": 89
+      },
+      {
+        "code": "CFG14",
+        "airline": "Lufthansa",
+        "popularity": 91
+      }
+    ]
+  },
+  {
+    "type": "747",
+    "code": "747-400",
+    "manufacturer": "Boeing",
+    "release": 1989,
+    "configurations": [
+      {
+        "code": "CFG15",
+        "airline": "Korean Air",
+        "popularity": 82
+      },
+      {
+        "code": "CFG16",
+        "airline": "Air China",
+        "popularity": 84
+      }
+    ]
+  },
+  {
+    "type": "E170",
+    "code": "E170-100",
+    "manufacturer": "Embraer",
+    "release": 2002,
+    "configurations": [
+      {
+        "code": "CFG17",
+        "airline": "LOT Polish Airlines",
+        "popularity": 77
+      },
+      {
+        "code": "CFG18",
+        "airline": "Republic Airways",
+        "popularity": 81
+      },
+      {
+        "code": "CFG19",
+        "airline": "Envoy Air",
+        "popularity": 74
+      }
+    ]
+  },
+  {
+    "type": "F70",
+    "code": "F70",
+    "manufacturer": "Fokker",
+    "release": 1994,
+    "configurations": [
+      {
+        "code": "CFG20",
+        "airline": "Austrian Airlines",
+        "popularity": 73
+      },
+      {
+        "code": "CFG21",
+        "airline": "TAM Airlines",
+        "popularity": 69
+      }
+    ]
+  },
+  {
+    "type": "A350",
+    "code": "A350-900",
+    "manufacturer": "Airbus",
+    "release": 2013,
+    "configurations": [
+      {
+        "code": "CFG22",
+        "airline": "Qatar Airways",
+        "popularity": 94
+      },
+      {
+        "code": "CFG23",
+        "airline": "Cathay Pacific",
+        "popularity": 88
+      },
+      {
+        "code": "CFG24",
+        "airline": "Finnair",
+        "popularity": 86
+      }
+    ]
+  },
+  {
+    "type": "737 MAX",
+    "code": "737-MAX8",
+    "manufacturer": "Boeing",
+    "release": 2017,
+    "configurations": [
+      {
+        "code": "CFG25",
+        "airline": "Norwegian",
+        "popularity": 78
+      },
+      {
+        "code": "CFG26",
+        "airline": "Flydubai",
+        "popularity": 83
+      },
+      {
+        "code": "CFG27",
+        "airline": "WestJet",
+        "popularity": 81
+      }
+    ]
+  }
+]
